@@ -2,10 +2,27 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mood Productivity Dashboard</title>
+    <title>Mood & Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Welcome To Mood Productivity Dashboard</h1>
+
+    <h2>Mood & Productivity Dashboard</h2>
+
+    <div class="card">
+        <h3>Today’s Mood</h3>
+        <button class="btn">😊 Happy</button>
+        <button class="btn">😐 Neutral</button>
+        <button class="btn">😔 Sad</button>
+    </div>
+
+    <div class="card">
+        <h3>Task Tracker</h3>
+        <input type="text" id="taskInput" placeholder="Add a task...">
+        <button class="btn" id="addTaskBtn">Add</button>
+        <ul id="taskList"></ul>
+    </div>
+
+<script src="script.js"></script>
 </body>
 </html>
