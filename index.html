@@ -8,18 +8,21 @@
 <body>
 
     <h2>Mood & Productivity Dashboard</h2>
-
     <div class="card">
         <h3>Today’s Mood</h3>
-        <button class="btn">😊 Happy</button>
-        <button class="btn">😐 Neutral</button>
-        <button class="btn">😔 Sad</button>
+        <p id="selectedMood">No mood selected</p>
+
+        <button class="btn moodBtn">😊 Happy</button>
+        <button class="btn moodBtn">😐 Neutral</button>
+        <button class="btn moodBtn">😔 Sad</button>
     </div>
 
     <div class="card">
         <h3>Task Tracker</h3>
+
         <input type="text" id="taskInput" placeholder="Add a task...">
         <button class="btn" id="addTaskBtn">Add</button>
+
         <ul id="taskList"></ul>
     </div>
 
