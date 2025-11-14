@@ -40,11 +40,12 @@ h2 {
 }
 
 #taskList li {
-    margin: 5px 0;
+    margin: 6px 0;
     background: #e9e9e9;
-    padding: 6px;
+    padding: 8px;
     border-radius: 5px;
     list-style-type: none;
+    cursor: pointer;
 }
 
 .deleteBtn {
@@ -59,4 +60,9 @@ h2 {
 
 .deleteBtn:hover {
     background: darkred;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
 }
